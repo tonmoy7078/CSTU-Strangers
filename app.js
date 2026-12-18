@@ -6,7 +6,7 @@
 
 // SUPABASE CONFIGURATION
 const SUPABASE_URL = "https://fuvegepbtcghjpnsiwqn.supabase.co";
-const SUPABASE_ANON_KEY = "PASTE_YOUR_SB_PUBLISHABLE_KEY_HERE";
+const SUPABASE_ANON_KEY = "sb_publishable_ZhoRmg1WqFyYt-jfmzTCOg_ALi_H4sG";
 
 // INITIALIZATION
 let db = null;
