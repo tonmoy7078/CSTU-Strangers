@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b1d"><title>CSTU Strangers — Talk to someone new</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient a1"></div><div class="ambient a2"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><img class="brand-logo" src="cstu-logo.jpg" alt="Chandpur Science and Technology University logo"><span>CSTU <b>STRANGERS</b><small>MEET • CHAT • CONNECT</small></span></a>
+    <div class="top-right"><span class="live-dot"></span><span id="onlineCount">1 online</span><button class="icon-btn" id="themeBtn" title="Toggle theme">☼</button></div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="pill"><span class="live-dot"></span> A little conversation can change your day</div>
+      <h1>Meet someone.<br><span>Say something.</span></h1>
+      <p class="intro">No profiles. No pressure. Just you and a new person from anywhere.</p>
+      <div class="hero-actions"><button class="primary" id="startBtn">Find a Stranger <span>↗</span></button><button class="secondary" id="howBtn">How it works</button></div>
+      <div class="trust"><span>✦ Anonymous by default</span><span>⌁ Skip anytime</span><span>♡ Be respectful</span></div>
+    </section>
+
+    <section class="chat-wrap hidden" id="chatPanel">
+      <div class="chat-head"><div><div class="chat-title"><span class="avatar">?</span><span><b id="partnerName">Finding someone...</b><small id="chatStatus">Connecting you randomly</small></span></div></div><div class="chat-actions"><button class="secondary small" id="nextBtn">↻ Next</button><button class="danger small" id="endBtn">End chat</button></div></div>
+      <div class="messages" id="messages"><div class="system-msg">Welcome! Keep personal information private and treat your stranger with respect.</div></div>
+      <div class="typing hidden" id="typing">Stranger is typing…</div>
+      <div class="composer"><label class="attach" title="Send image">＋<input id="imageInput" type="file" accept="image/*" hidden></label><textarea id="messageInput" rows="1" placeholder="Write a message…"></textarea><button class="emoji" id="emojiBtn" title="Emoji">☺</button><button class="send" id="sendBtn">➤</button></div>
+      <div class="chat-foot"><span>Never share passwords, financial details or private information.</span><button id="reportBtn">⚑ Report</button></div>
+    </section>
+
+    <section class="features" id="features">
+      <article><div class="feature-icon">◉</div><h3>Totally anonymous</h3><p>Start chatting without creating an account or sharing your identity.</p></article>
+      <article><div class="feature-icon">↗</div><h3>Meet at random</h3><p>Every new chat is a chance to meet someone you haven't met before.</p></article>
+      <article><div class="feature-icon">♡</div><h3>Your choice, always</h3><p>Skip or end a conversation whenever you want. Report abusive behavior.</p></article>
+    </section>
+    <footer><span>✦ CSTU STRANGERS</span><span>Be kind. Stay safe. Keep it anonymous.</span></footer>
+  </main>
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body></html>
