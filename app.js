@@ -272,7 +272,7 @@ async function send() {
 
   } catch (e) {
     console.error(e);
-    toast("Message could not be sent.");
+    toast("Send failed: " + e.message);
     if (input) input.value = body;
 
   } finally {
